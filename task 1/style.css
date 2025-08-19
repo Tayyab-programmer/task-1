@@ -1,0 +1,1476 @@
+  body {
+    font-family: "Raleway" !important;
+    ;
+    margin: auto;
+  }
+
+
+
+
+
+  .in {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+  }
+
+  nav {
+    background-color: white;
+    padding: 15px 0;
+    font-family: monospace;
+    width: 80vb;
+    margin: 0;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .shape a {
+    color: #666666;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 300px(light);
+    margin-left: 20px;
+
+
+  }
+
+  .nav-links {
+    display: flex;
+    list-style: none;
+    color: #8c979e !important;
+  }
+
+  .top {
+    color: #8c979e !important;
+    font-weight: 500;
+  }
+
+  .nav-links li {
+    margin-left: 30px;
+  }
+
+  .nav-links a {
+    color: grey;
+    text-decoration: none;
+    font-size: 13px/53px;
+    font-weight: 500(light);
+    transition: color 0.3s;
+    letter-spacing: -1px;
+  }
+
+  .nav-links a:hover {
+    color: #4CAF50;
+  }
+
+  .menu-toggle {
+    display: none;
+    cursor: pointer;
+    color: gainsboro;
+    font-size: 24px;
+  }
+
+  /* @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      width: 100%;
+      position: absolute;
+      top: 70px;
+      left: 0;
+      background-color: #333;
+      padding: 20px;
+      min-width: 80vb;
+      margin: 0px;
+    }
+
+    .nav-links.active {
+      display: flex;
+    }
+
+    .nav-links li {
+      margin: 15px 0;
+      text-align: center;
+    }
+
+    .menu-toggle {
+      display: block;
+    }
+  } */
+
+
+
+
+
+
+
+  .carousel {
+    height: auto;
+    max-height: 600px;
+  }
+
+  .carousel img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    /* image stretch na ho, crop ho jaye */
+  }
+
+
+  .carousel {
+    position: relative;
+    width: 100%;
+    /* full width */
+    /* height: 500px; */
+    /* height fix karo */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+  }
+
+  .carousel-text {
+    position: absolute;
+    top: 50%;
+    /* vertically center */
+    left: 50%;
+    /* horizontally center */
+    transform: translate(-50%, -50%);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    width: 80%;
+  }
+
+
+  @font-face {
+    font-family: raleway;
+    src: url('font/Raleway-Light.ttf');
+  }
+
+
+  .carousel-text h2 {
+    margin: 0 0 10px 0;
+    font-size: 60px;
+    margin-bottom: 20px;
+    font-weight: 500;
+
+  }
+
+  .carousel-text p {
+    margin: 0;
+    font-size: 14px/24px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-weight: 400;
+
+  }
+
+  .carousel-buttons {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+  }
+
+  .carousel-btn1 {
+    background-color: rgb(91, 12, 216);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    width: 190px;
+    height: 50px
+  }
+
+  .carousel-btn2 {
+
+    color: white;
+    border-color: white;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    width: 190px;
+    height: 50px;
+  }
+
+  .carousel-btn:hover {
+    background: rgba(255, 255, 255, 0.9);
+  }
+
+
+
+
+  .content-box {
+    display: flex;
+    width: 1260px;
+    height: 600px;
+    ;
+    /* margin: 20px auto;  */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+
+  }
+
+
+
+  .image-side {
+    flex: 1;
+  }
+
+  .image-side img {
+    width: 100%;
+    height: 65%;
+    object-fit: cover;
+    display: block;
+    margin-top: 110px;
+  }
+
+  .text-side {
+    flex: 1;
+    padding: 30px;
+    background: #ffff;
+    margin-top: 140px;
+    margin-left: 100px;
+  }
+
+  .text-side h2 {
+    color: #333;
+    margin-top: 0;
+  }
+
+  .text-side p {
+    color: #8c979e;
+    line-height: 1.6;
+    font-weight: 400;
+  }
+
+  .read1 {
+    background-color: rgb(91, 12, 216);
+    width: 140px;
+    height: 40px;
+    border: 0;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+  }
+
+  @media (max-width: 768px) {
+    .content-box {
+      flex-direction: column;
+    }
+
+    .image-side {
+      height: 300px;
+    }
+  }
+
+
+
+
+
+
+  .content-box1 {
+    display: flex;
+    max-width: 1300px;
+    height: 600px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-direction: row-reverse;
+    background-color: #f0f3f4;
+  }
+
+  .image-side1 {
+    flex: 1;
+  }
+
+  .image-side1 img {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+    display: block;
+    margin-top: 50px;
+  }
+
+  .text-side1 {
+    flex: 1;
+    padding: 30px;
+    margin-top: 110px;
+    margin-left: 80px;
+
+  }
+
+  .text-side1 h2 {
+    color: #333;
+    margin-top: 0;
+
+  }
+
+  .text-side1 p {
+    color: #8c979e;
+    line-height: 1.6;
+  }
+
+
+
+  @media (max-width: 768px) {
+
+    .content-box1 {
+      flex-direction: column;
+    }
+
+    .image-side1 {
+      height: 300px;
+    }
+
+  }
+
+  .see {
+    background-color: rgb(91, 12, 216);
+    width: 140px;
+    height: 40px;
+    border: 0;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+  }
+
+
+
+
+
+  /* .carousel {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 800px;
+    margin: 0;
+    background: #f0f0f0;
+  } */
+
+  .carousel1 {
+    position: relative;
+    width: 1260px;
+    height: 600px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px r(0, 0, 0, gba 0.3);
+    margin-bottom: 0px !important;
+  }
+
+
+
+  .text1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    width: 80%;
+
+  }
+
+  .text1 h2 {
+    margin: 0 0 10px 0;
+    font-size: 60px;
+    margin-bottom: 30px;
+
+    font-weight: lighter;
+    margin-bottom: 50px;
+  }
+
+  .text1 p {
+    margin: 0;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: small;
+    color: #ffff;
+  }
+
+  .button3 {
+    background-color: rgb(91, 12, 216);
+    border: 0;
+    width: 170px;
+    height: 40px;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+
+  .src {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1500px;
+    width: 100%;
+    margin: 0;
+    background: #f0f0f0;
+  }
+
+  .src img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1500px;
+    width: 100%;
+    margin: 0;
+    background: #f0f0f0;
+  }
+
+
+
+
+
+
+  .down {
+    text-align: center;
+    background-color: #f0f3f4;
+    height: 350px;
+    margin-top: 0px !important;
+    margin-bottom: 30px;
+  }
+
+  .down h1 {
+    font-weight: 100;
+  }
+
+  .down p {
+    color: rgb(169, 159, 159);
+  }
+
+  .now {
+    background-color: rgb(91, 12, 216);
+    width: 140px;
+    height: 40px;
+    border: 0;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+  }
+
+  .project {
+    background-color: black;
+    color: white;
+    text-align: center;
+    min-width: 300px;
+    margin: 0px;
+  }
+
+  .project h2 {
+    font-weight: 400;
+  }
+
+  .project p {
+    font-weight: 100;
+  }
+
+  .project {
+    height: 100px;
+    width: 1200px
+  }
+
+
+
+
+  .carousel-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    ;
+  }
+
+
+  .slides {
+    display: flex;
+    width: 200%;
+    transition: transform 0.5s ease;
+  }
+
+  .slide {
+    width: 50%;
+    position: relative;
+  }
+
+  .slide img {
+    width: 100%;
+    display: block;
+    height: 400px;
+    object-fit: cover;
+  }
+
+
+  .slide-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 80%;
+  }
+
+
+  .controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+  }
+
+  .control-btn {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin: 0 5px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  /* ریڈیو بٹنز کے ذریعے کام کرنے کا طریقہ */
+  #slide1:checked~.carousel-container .slides {
+    transform: translateX(0);
+  }
+
+  #slide2:checked~.carousel-container .slides {
+    transform: translateX(-50%);
+  }
+
+  input[type="radio"] {
+    display: none;
+  }
+
+  .loge {
+    background-color: rgb(228, 224, 220);
+  }
+
+  .my {
+    width: 100px !important;
+    height: 100px !important;
+    text-align: center !important;
+
+  }
+
+  .loge h3 {
+    text-align: center;
+    max-width: 1500px;
+    height: 45px;
+  }
+
+  .logos {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 250px;
+  }
+
+  .like {
+    display: flex;
+    /* Text aur button ko side by side lane ke liye */
+    align-items: center;
+    /* Vertically center align kare */
+    justify-content: space-between;
+    /* Text left, button right */
+    padding: 100px 200px;
+    /* Div ka size barhane ke liye padding */
+    background-color: #f0f0f0;
+    /* Optional: background color */
+    border-radius: 12px;
+    /* Optional: rounded corners */
+    max-width: 1000px;
+    /* Optional: max width set kare */
+    margin: 20px auto;
+    /* Center page me */
+  }
+
+  .like h2 {
+    margin: 0;
+    font-size: 24px;
+    /* Text ko bada karne ke liye */
+  }
+
+  .likebtn {
+    text-decoration: none;
+    /* underline remove kare */
+    color: #fff;
+    background-color: rgb(91, 12, 216);
+    padding: 12px 24px;
+    width: 200px;
+    height: 50px;
+    display: inline-block;
+    /* Button ke liye */
+    border: none;
+    /* Agar default border ho to remove */
+    cursor: pointer;
+  }
+
+  .likebtn {
+    background-color: rgb(91, 12, 216);
+  }
+
+  .black {
+    background-color: black;
+    color: white;
+    width: 1220px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    /* Horizontal center */
+    align-items: center;
+    /* Vertical center */
+    font-weight: 100;
+    word-spacing: 5px;
+  }
+
+  .blackP {
+    margin: 0;
+    /* Margin remove kare */
+    font-size: 16px;
+    color: #ffffff;
+  }
+
+
+  .lik {
+    text-align: center;
+  }
+
+
+
+
+  .EMPTY {
+    max-width: 1500px;
+    text-align: center;
+    background-color: blanchedalmond;
+    height: 600px;
+  }
+
+
+
+
+
+
+
+
+
+
+  @font-face {
+    font-family: 'Raleway';
+    src: url('font/Raleway-Light.ttf');
+    src: url(font/Raleway-Light.ttf);
+    font-weight: lighter;
+    font-style: normal;
+  }
+
+
+  /* Top grid (8 images) */
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    max-width: 1200px;
+
+  }
+
+  .project {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .project img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .project:hover img {
+    transform: scale(1.1);
+  }
+
+  .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .project:hover .overlay,
+  .half-project:hover .overlay {
+    opacity: 1;
+  }
+
+  /* Bottom row (2 images, no gap, black bg) */
+  .projects-row2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+
+    background: #000;
+    /* black background */
+  }
+
+  .half-project {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+  }
+
+  .half-project img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+
+  .half-project:hover img {
+    transform: scale(1.1);
+  }
+
+
+  /* Row 3 bhi 4 column ki grid hogi */
+  .row3 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1200px;
+  }
+
+  .row3 .project {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .row3 .project img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .row3 .project:hover img {
+    transform: scale(1.1);
+  }
+
+  .row3 .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .row3 .project:hover .overlay {
+    opacity: 1;
+  }
+
+  /* Black empty box */
+  .empty-box {
+    background: #000;
+    height: 200px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+  .carousel-container {
+    width: 100%;
+    height: 500px;
+    /* auto margin hata diya */
+    overflow: hidden;
+    position: relative;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    background: url("https://149842022.v2.pressablecdn.com/wp-content/uploads/sites/59/2016/12/photo-1451417379553-15d8e8f49cde.jpg") center center / cover no-repeat;
+  }
+
+  .slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease-in-out;
+  }
+
+  .slide {
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+
+  .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* container poora cover ho jaye */
+    border-radius: 10px;
+  }
+
+
+  /* Arrows */
+  /* Arrows (Empty Boxes) */
+  .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    /* box ka width */
+    height: 20px;
+    /* box ka height */
+    background: transparent;
+    /* transparent */
+    border: 1px solid #666666;
+    /* patli line wali border */
+    cursor: pointer;
+    user-select: none;
+    z-index: 10;
+    transition: all 0.3s ease;
+  }
+
+  .arrow:hover {
+    background: rgba(255, 255, 255, 0.1);
+    /* halka hover */
+  }
+
+  .arrow.left {
+    left: 200px;
+  }
+
+  .arrow.right {
+    right: 200px;
+  }
+
+  /* Dots */
+  .dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+  }
+
+  .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+  }
+
+  .dot.active {
+    background: white;
+  }
+
+  .my {
+    margin-left: 250px;
+    border-radius: 300px;
+  }
+
+  .my img {
+    border-radius: 700px;
+  }
+
+
+
+
+
+
+
+  .clients-carousel {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    background: #ffff;
+  }
+
+  .clients-carousel h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+  }
+
+  .carousel-wrapper {
+    position: relative;
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+  }
+
+  .carousel-track {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+  }
+
+  .carousel-slide {
+    min-width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .carousel-slide img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    /* border: 1px solid #ddd; */
+    border-radius: 8px;
+    background: #fff;
+    padding: 10px;
+  }
+
+  /* -------------------- Tumhari Original CSS (Untouched) -------------------- */
+
+  /* (Tumhara full CSS code jo tumne bheja tha wahi rakho) */
+
+
+  /* -------------------- Responsive Layer Start -------------------- */
+
+  /* Navbar Responsive */
+  @media (max-width: 768px) {
+    .navbar {
+      flex-wrap: wrap;
+      padding: 0 10px;
+      width: 90%
+    }
+
+    .top {
+      width: 100%;
+    }
+
+    .nav-links {
+      display: none;
+      /* Hide links by default */
+      flex-direction: column;
+      /* width: 100%;  Adjusted to take full width */
+      background: #333;
+      padding: 15px 0;
+    }
+
+    .nav-links.active {
+      display: flex;
+      /* Show links when active */
+    }
+
+    .nav-links li {
+      margin: 12px 0;
+      text-align: center;
+    }
+
+    .menu-toggle {
+      display: block;
+      /* Show hamburger menu on mobile */
+      cursor: pointer;
+    }
+  }
+
+
+  /* Carousel Responsive */
+  @media (max-width: 992px) {
+
+    .carousel,
+
+    .carousel-container {
+      height: auto;
+      min-height: 300px;
+    }
+
+    .carousel1 {
+      height: 700px;
+    }
+
+    .carousel img,
+    .carousel1 img,
+    .carousel-container img {
+      height: auto;
+      max-height: 400px;
+    }
+
+    .carousel img {
+      height: auto;
+      height: 500px;
+    }
+
+    .carousel-text h2,
+    .text1 h2 {
+      font-size: 36px;
+    }
+
+    .carousel-text p,
+    .text1 p {
+      font-size: 16px;
+    }
+
+    .carousel-buttons {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .carousel-btn1,
+    .carousel-btn2 {
+      width: 160px;
+      height: 45px;
+      font-size: 14px;
+    }
+
+  }
+
+  @media (max-width: 600px) {
+
+    .carousel {
+      height: auto;
+      min-height: 250px;
+    }
+
+    .carousel-container {
+      height: auto;
+      min-height: 350px;
+      border-radius: 0px;
+    }
+
+    .carousel-container text {
+      width: 300px;
+    }
+
+    .carousel img,
+    .carousel-container img {
+      max-height: 250px;
+    }
+
+    .carousel-text {
+      width: 90%;
+      padding: 10px;
+    }
+
+    .carousel-text h2,
+    .text1 h2 {
+      font-size: 24px;
+    }
+
+    .carousel-text p,
+    .text1 p {
+      font-size: 12px;
+    }
+
+    .carousel-btn1,
+    .carousel-btn2 {
+      width: 140px;
+      height: 40px;
+      font-size: 12px;
+    }
+
+    .carousel-buttons {
+      bottom: 10px;
+      gap: 8px;
+    }
+  }
+
+  /* Mobile responsiveness */
+  @media (max-width: 768px) {
+    .carousel1 {
+      width: auto;
+      height: 600px;
+    }
+
+    .carousel1 img {
+      height: auto !important;
+      min-height: 600px;
+    }
+
+    .text1 {
+      bottom: 70px;
+      /* left: 150px; */
+      max-width: 50%;
+      /* Increase width on mobile */
+      padding: 8px;
+    }
+
+    .text1 h2 {
+      font-size: 1.5em;
+      /* Smaller font size for mobile */
+    }
+
+    .text1 p {
+      font-size: 0.9em;
+      /* Slightly smaller text on mobile */
+    }
+
+    .button3 {
+      font-size: 0.9em;
+      /* Adjust button size */
+      padding: 8px 16px;
+      /* Adjust button padding */
+    }
+  }
+
+  /* Extra small devices */
+  @media (max-width: 480px) {
+    .text1 {
+      max-width: 95%;
+      /* Allow text to fill more space */
+      padding: 6px;
+    }
+
+    .text1 h2 {
+      font-size: 1.2em;
+      /* Even smaller font size on small devices */
+    }
+
+    .text1 p {
+      font-size: 0.85em;
+      /* Reduce text size more for smaller screens */
+    }
+
+    .button3 {
+      font-size: 0.8em;
+      /* Adjust button size even further */
+      padding: 6px 12px;
+      /* Smaller padding for tiny screens */
+    }
+  }
+
+  /* Content Boxes Responsive */
+  @media (max-width: 992px) {
+
+    .content-box,
+    .content-box1 {
+      flex-direction: column;
+      width: 100%;
+      height: auto;
+      margin: 20px auto;
+    }
+
+    .image-side img,
+    .image-side1 img {
+      width: 100%;
+      height: auto;
+      margin-top: 20px;
+    }
+
+    .text-side,
+    .text-side1 {
+      margin: 20px auto;
+      text-align: center;
+    }
+  }
+
+  /* Projects Grid Responsive */
+  .projects,
+  .row3 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  @media (max-width: 992px) {
+
+    .projects,
+    .row3 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 600px) {
+
+    .projects,
+    .row3 {
+      grid-template-columns: 1fr;
+    }
+
+    .projects-row2 {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Like Section Responsive */
+  @media (max-width: 992px) {
+    .like {
+      flex-direction: column;
+      padding: 30px 20px;
+      text-align: center;
+      gap: 20px;
+    }
+
+    .likebtn {
+      width: auto;
+      max-width: 250px;
+    }
+  }
+
+  /* Footer Black Section Responsive */
+  @media (max-width: 992px) {
+    .black {
+      width: 100%;
+      height: auto;
+      flex-direction: column;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .blackP {
+      font-size: 14px;
+      text-align: center;
+    }
+
+  }
+
+  @media (max-width: 600px) {
+    .src {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 200px;
+      width: 100%;
+      margin: 0;
+      background: #f0f0f0;
+    }
+
+    .src img {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 200px;
+      width: 100%;
+      margin: 0;
+      background: #f0f0f0;
+    }
+
+    .empty-box {
+      display: none;
+    }
+
+
+
+  }
+
+
+
+  /* ---------------- Ultra Wide Screens (1800px+) ---------------- */
+  @media (min-width: 1000px) {
+
+    /* Navbar ko stretch karo */
+    /* .navbar {
+    width: auto !important;
+    max-width: 2000px !important;
+    padding: 0 40px !important;
+  } */
+
+    /* Large content sections */
+    .navbar,
+    .carousel,
+    .content-box1,
+    .projects,
+    .row3,
+    .projects-row2,
+    .black,
+    .src,
+    .down,
+    .project,
+    .clients-carousel,
+    .carousel-container {
+      max-width: 2000px !important;
+      margin: 0px !important;
+    }
+
+    .carousel1 {
+      width: auto !important;
+      max-width: 2000px !important;
+    }
+
+    .content-box {
+      width: auto !important;
+      max-width: 2000px !important;
+    }
+
+    .content-box img,
+    .content-box1 img {
+      height: auto !important;
+      max-height: 700px !important;
+      width: auto !important;
+      max-width: 700px !important;
+    }
+
+
+
+
+    /* Carousel ko bara karo */
+    .carousel {
+      position: relative;
+     
+    
+      height: 1700px !important;
+      /* jitni chhoti height chahiye */
+      overflow: hidden;
+      /* extra image crop ho jaye */
+      margin:0px;
+    }
+
+    .carousel img {
+      width: 2100px;
+      height: 100% !important;
+      /* image container ko poora fill kare */
+      object-fit: cover;
+      /* 👈 crop karke fit kar dega */
+      display: block;
+    }
+
+
+    .carousel-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+    } 
+
+
+
+    .carousel-text h2,
+    .text1 h2 {
+      font-size: 80px;
+      
+    }
+
+    .carousel-text p,
+    .text1 p {
+      font-size: 22px;
+    }
+
+    /* Buttons bade screens pe thode aur bade */
+    .carousel-btn1,
+    .carousel-btn2,
+    .button3,
+    .see,
+    .read1,
+    .now,
+    .likebtn {
+      width: 220px;
+      height: 60px;
+      font-size: 20px;
+    }
+
+    /* Like section expand */
+    .like {
+      max-width: 1600px;
+      /* padding: 80px 100px; */
+      font-size: 22px;
+      margin: 0px;
+    }
+
+    /* Logos ke beech ka gap bara */
+    .logos {
+      gap: 400px;
+    }
+
+    /* Black footer section expand */
+    .black {
+      width: 90%;
+      max-width: 2000px;
+      height: 150px;
+      font-size: 20px;
+    }
+
+    /* Projects grid bada */
+    .projects,
+    .row3 {
+      grid-template-columns: repeat(4, 1fr);
+      max-width: 2000px;
+      /* gap: 20px; */
+    }
+
+    .projects-row2 {
+      grid-template-columns: 1fr 1fr;
+      max-width: 2000px;
+    }
+  }
+
+  /* Ultra Wide Screens fix
+@media (min-width: 1800px) {
+  .navbar,
+  .content-box,
+  .content-box1,
+  .carousel1,
+  .projects,
+  .row3,
+  .projects-row2,
+  .black,
+  .like,
+  .carousel-container 
+  .carousel{
+    width: 90% !important;          sab ko same %
+    max-width: 2000px !important;   upper limit
+    margin: 0 auto !important;       center ali
+  }
+ 
+}
+@media (min-width: 1800px) {
+  .carousel {
+    max-height: 300px !important;   limit kar di
+    height: 300px !important;       fixed rakha
+    overflow: hidden;   extra content hide 
+  }
+
+  .carousel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   image stretch nahi hogi, crop ho jayegi
+  }
+} */
